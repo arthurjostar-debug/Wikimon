@@ -1,0 +1,15 @@
+*{
+  box-sizing:border-box;
+  margin: 0;
+  padding: 0;}
+
+body{
+  background-image: linear-gradient(90deg, hwb(270 20% 40% / 0.8509803921568627), hwb(260 0% 54%));
+}
+
+
+#Saudaçôes{
+  text-color: white;
+  text-shadow: 16px;
+  font-size: 40px;
+  text-align: center;}
