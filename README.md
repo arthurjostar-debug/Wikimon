@@ -1,2 +1,2 @@
 # Wiki-World4
-É isso ae
+Site para fins educacionais que pode se tornar um projeto pessoal.
