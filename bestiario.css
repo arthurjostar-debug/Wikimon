@@ -1,0 +1,12 @@
+h1,p,h2{
+    color: white;
+    -webkit-text-stroke: 1.4px #000000;
+}
+
+p{
+    font-size: 28px;
+}
+
+#Bestiario-hub{
+    text-align: center;
+}

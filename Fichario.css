@@ -1,0 +1,83 @@
+h1{
+    -webkit-text-stroke: 1.4px #000000;
+    color: white;
+}
+
+li{
+    margin-left: 40px;
+}
+
+.fichario{
+    display: flex;
+    flex-direction: row-reverse;          /* lado a lado (era column) */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 16px;
+    border: solid #ffffffb7;
+    border-radius: 12px;
+    margin-top: 16px;
+}
+
+.texto{                    
+    display: flex;
+    flex-direction: column;       /* o h1 e o texto um embaixo do outro */
+    gap: 12px;
+    font-size: 28px;
+    -webkit-text-stroke: 1.4px #000000;
+    color: white;
+    padding: 12px;
+    border: 2px solid #ffffff;
+}
+
+.informacoes{
+    width: 400px;
+    flex-shrink: 0;
+    border: solid #00ffddd2;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.informacoes h1{
+    text-align: center;
+}
+
+.informacoes img{
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+}
+
+.coluna-texto{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#Tabela_Status{
+    flex-direction: column;   /* h2 em cima, tabela embaixo */
+    align-items: center;
+    gap: 12px;
+    margin: 16px
+}
+
+#Tabela_Status h2{
+    -webkit-text-stroke: 1.4px #000000;
+    color: white;
+}
+
+#Bordabottom{
+    border-bottom: solid 1px;
+}
+
+#descricao{
+    background-color: rgb(0, 255, 170);
+}
+
+#Habilidades{
+    color: white;
+    -webkit-text-stroke: 1.4px #000000;
+    font-size: 28px;
+    border: 2px solid;
+    padding: 12px;
+}
