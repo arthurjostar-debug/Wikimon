@@ -15,7 +15,7 @@ html,body{
 
 @font-face {
   font-family: "Pixel";
-  src: url("./Pixel Digivolve Italic.otf") format('opentype');
+  src: url("/Wikimon/Pixel Digivolve Italic.otf") format("opentype");
 }
 
 body{
@@ -63,7 +63,7 @@ body{
 
 .Topo{
   position: relative;
-  background-image: url("./Topo da Wiki.jpg");
+  background-image: url=("/Wikimon/./Topo da Wiki.jpg");
   background-size: cover;
   background-position: 50% 30%;
   background-repeat: no-repeat;
